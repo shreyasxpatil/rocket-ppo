@@ -1,2 +1,24 @@
-﻿.worktrees/
+# Worktrees & tooling
+.worktrees/
 .superpowers/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+checkpoints/
+
+# Node / Vite
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
